@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="9eda7baf-ab68-4f8c-9891-ac3141b847de" name="@2240689797e6 2026-12-04 06:41:53" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T06:41:53.7741485-08:00" queuing="2026-12-04T06:41:53.7741485-08:00" start="2026-12-04T06:41:53.2513141-08:00" finish="2026-12-04T06:41:53.8053676-08:00" />
+  <TestSettings name="default" id="a6e7dd4d-1489-4d19-a874-f08ca10bb3e3">
+    <Deployment runDeploymentRoot="_2240689797e6_2026-12-04_06_41_53" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="d9504e0a-bed4-4f6e-90ff-20dcc2b714d4" testId="e5333f93-bb4c-f2cf-1d6f-6aacf5923450" testName="RoundUpHalfCentWithCard" computerName="2240689797e6" duration="00:00:00.0000800" startTime="2026-12-04T06:41:53.7168529-08:00" endTime="2026-12-04T06:41:53.7169924-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d9504e0a-bed4-4f6e-90ff-20dcc2b714d4" />
+    <UnitTestResult executionId="125dcafb-aa12-4f27-8ac6-bf2aad7753e8" testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" testName="RegularOrder_1000WithoutLoyalty_TotalIs1300" computerName="2240689797e6" duration="00:00:00.0035205" startTime="2026-12-04T06:41:53.6513123-08:00" endTime="2026-12-04T06:41:53.6704304-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="125dcafb-aa12-4f27-8ac6-bf2aad7753e8" />
+    <UnitTestResult executionId="08c79ad3-eacb-4098-80a8-e182aa507a89" testId="5b173d5b-f3f6-645c-b798-c92272057b51" testName="FreeShippingWithCard" computerName="2240689797e6" duration="00:00:00.0000735" startTime="2026-12-04T06:41:53.6746249-08:00" endTime="2026-12-04T06:41:53.6747479-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="08c79ad3-eacb-4098-80a8-e182aa507a89" />
+    <UnitTestResult executionId="d0fb0e7d-78f5-4926-892c-d2d94cb2b2c5" testId="e1e1893e-dfc3-3e65-6224-69fa3d9ca621" testName="MaxAccepted" computerName="2240689797e6" duration="00:00:00.0000803" startTime="2026-12-04T06:41:53.7171003-08:00" endTime="2026-12-04T06:41:53.7172351-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d0fb0e7d-78f5-4926-892c-d2d94cb2b2c5" />
+    <UnitTestResult executionId="dff5117d-d3af-4b2e-8d00-b49aca696b40" testId="86fe7397-881e-166f-aa28-74a8f7e23969" testName="AboveMaximumRejected" computerName="2240689797e6" duration="00:00:00.0001480" startTime="2026-12-04T06:41:53.7179341-08:00" endTime="2026-12-04T06:41:53.7187689-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dff5117d-d3af-4b2e-8d00-b49aca696b40" />
+    <UnitTestResult executionId="b2709464-97fd-4db3-9aad-e6d71d5822f5" testId="5bab65cc-b638-b403-16e0-4572d4d8f737" testName="AtBulkDiscount" computerName="2240689797e6" duration="00:00:00.0121693" startTime="2026-12-04T06:41:53.6750498-08:00" endTime="2026-12-04T06:41:53.6874056-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b2709464-97fd-4db3-9aad-e6d71d5822f5">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.AreEqual failed. Expected:&lt;4750&gt;. Actual:&lt;5000&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.AtBulkDiscount() in /workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 62
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="16b91b33-1e57-4ffb-8fd9-1d02513c1879" testId="3f1f7d69-8adf-d28c-7fa9-ee219473b0d1" testName="ExpressAtFreeShipping" computerName="2240689797e6" duration="00:00:00.0002720" startTime="2026-12-04T06:41:53.7164748-08:00" endTime="2026-12-04T06:41:53.7168273-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="16b91b33-1e57-4ffb-8fd9-1d02513c1879">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.AreEqual failed. Expected:&lt;4500&gt;. Actual:&lt;4000&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.ExpressAtFreeShipping() in /workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 90
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6fdd5477-1168-481d-b4a0-a45c3007feef" testId="fcd46cbb-7e4b-2317-b376-1be82072dbf9" testName="CardWinsOverBulkDiscount" computerName="2240689797e6" duration="00:00:00.0002568" startTime="2026-12-04T06:41:53.6876990-08:00" endTime="2026-12-04T06:41:53.6880046-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6fdd5477-1168-481d-b4a0-a45c3007feef">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.AreEqual failed. Expected:&lt;5400&gt;. Actual:&lt;5100.00&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.CardWinsOverBulkDiscount() in /workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 76
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0d38906d-9764-4c43-a32c-9bbb80a6a3a0" testId="49611510-21a5-c31a-0884-3dff5d9bff81" testName="BelowBulkDiscount" computerName="2240689797e6" duration="00:00:00.0000681" startTime="2026-12-04T06:41:53.6749050-08:00" endTime="2026-12-04T06:41:53.6750228-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0d38906d-9764-4c43-a32c-9bbb80a6a3a0" />
+    <UnitTestResult executionId="84e83444-a465-4e5d-ba71-8df38fb09ab0" testId="3d86e778-d09a-5e6e-cbe2-3dac70a7f6b3" testName="BelowMinimumRejected" computerName="2240689797e6" duration="00:00:00.0005945" startTime="2026-12-04T06:41:53.7172628-08:00" endTime="2026-12-04T06:41:53.7179073-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84e83444-a465-4e5d-ba71-8df38fb09ab0" />
+    <UnitTestResult executionId="b127063c-11ca-4252-b899-74edb4c17de6" testId="f42fadd4-8377-9613-62e7-8f1984cae381" testName="ZeroPaysDelivery" computerName="2240689797e6" duration="00:00:00.0001986" startTime="2026-12-04T06:41:53.6738169-08:00" endTime="2026-12-04T06:41:53.6741502-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b127063c-11ca-4252-b899-74edb4c17de6" />
+    <UnitTestResult executionId="cc93badf-0a0b-42e7-abd0-20f6545724f7" testId="275048d5-5467-1f31-00db-6c3b40b4dd37" testName="AboveBulkDiscount" computerName="2240689797e6" duration="00:00:00.0000924" startTime="2026-12-04T06:41:53.6874719-08:00" endTime="2026-12-04T06:41:53.6876698-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cc93badf-0a0b-42e7-abd0-20f6545724f7" />
+    <UnitTestResult executionId="3de92f69-071c-4f96-b939-bda461ab2163" testId="3ec7b33b-bc83-d47f-6e24-2a19e0164a23" testName="AboveFreeShipping" computerName="2240689797e6" duration="00:00:00.0000679" startTime="2026-12-04T06:41:53.6747682-08:00" endTime="2026-12-04T06:41:53.6748842-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3de92f69-071c-4f96-b939-bda461ab2163" />
+    <UnitTestResult executionId="754cc50d-4aae-46ec-bc34-d89430eef536" testId="d132db40-c1b2-9cd9-5a34-27d9cbc3a1a4" testName="ExpressBelowThreshold" computerName="2240689797e6" duration="00:00:00.0000882" startTime="2026-12-04T06:41:53.7162527-08:00" endTime="2026-12-04T06:41:53.7164369-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="754cc50d-4aae-46ec-bc34-d89430eef536" />
+    <UnitTestResult executionId="866cabd2-31b0-4ce6-b547-fa7039521951" testId="16408774-0561-9010-65ea-9e2ccbb2ad30" testName="BelowFreeShipping" computerName="2240689797e6" duration="00:00:00.0001518" startTime="2026-12-04T06:41:53.6743747-08:00" endTime="2026-12-04T06:41:53.6745904-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="866cabd2-31b0-4ce6-b547-fa7039521951" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="BelowFreeShipping" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="16408774-0561-9010-65ea-9e2ccbb2ad30">
+      <Execution id="866cabd2-31b0-4ce6-b547-fa7039521951" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="BelowFreeShipping" />
+    </UnitTest>
+    <UnitTest name="RegularOrder_1000WithoutLoyalty_TotalIs1300" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="f1162bb7-d75d-3049-9a15-efc939b2d84f">
+      <Execution id="125dcafb-aa12-4f27-8ac6-bf2aad7753e8" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="RegularOrder_1000WithoutLoyalty_TotalIs1300" />
+    </UnitTest>
+    <UnitTest name="AboveMaximumRejected" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="86fe7397-881e-166f-aa28-74a8f7e23969">
+      <Execution id="dff5117d-d3af-4b2e-8d00-b49aca696b40" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="AboveMaximumRejected" />
+    </UnitTest>
+    <UnitTest name="BelowMinimumRejected" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="3d86e778-d09a-5e6e-cbe2-3dac70a7f6b3">
+      <Execution id="84e83444-a465-4e5d-ba71-8df38fb09ab0" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="BelowMinimumRejected" />
+    </UnitTest>
+    <UnitTest name="FreeShippingWithCard" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="5b173d5b-f3f6-645c-b798-c92272057b51">
+      <Execution id="08c79ad3-eacb-4098-80a8-e182aa507a89" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="FreeShippingWithCard" />
+    </UnitTest>
+    <UnitTest name="AboveFreeShipping" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="3ec7b33b-bc83-d47f-6e24-2a19e0164a23">
+      <Execution id="3de92f69-071c-4f96-b939-bda461ab2163" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="AboveFreeShipping" />
+    </UnitTest>
+    <UnitTest name="CardWinsOverBulkDiscount" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="fcd46cbb-7e4b-2317-b376-1be82072dbf9">
+      <Execution id="6fdd5477-1168-481d-b4a0-a45c3007feef" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="CardWinsOverBulkDiscount" />
+    </UnitTest>
+    <UnitTest name="MaxAccepted" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="e1e1893e-dfc3-3e65-6224-69fa3d9ca621">
+      <Execution id="d0fb0e7d-78f5-4926-892c-d2d94cb2b2c5" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="MaxAccepted" />
+    </UnitTest>
+    <UnitTest name="BelowBulkDiscount" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="49611510-21a5-c31a-0884-3dff5d9bff81">
+      <Execution id="0d38906d-9764-4c43-a32c-9bbb80a6a3a0" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="BelowBulkDiscount" />
+    </UnitTest>
+    <UnitTest name="ExpressAtFreeShipping" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="3f1f7d69-8adf-d28c-7fa9-ee219473b0d1">
+      <Execution id="16b91b33-1e57-4ffb-8fd9-1d02513c1879" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressAtFreeShipping" />
+    </UnitTest>
+    <UnitTest name="RoundUpHalfCentWithCard" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="e5333f93-bb4c-f2cf-1d6f-6aacf5923450">
+      <Execution id="d9504e0a-bed4-4f6e-90ff-20dcc2b714d4" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="RoundUpHalfCentWithCard" />
+    </UnitTest>
+    <UnitTest name="ZeroPaysDelivery" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="f42fadd4-8377-9613-62e7-8f1984cae381">
+      <Execution id="b127063c-11ca-4252-b899-74edb4c17de6" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ZeroPaysDelivery" />
+    </UnitTest>
+    <UnitTest name="AtBulkDiscount" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="5bab65cc-b638-b403-16e0-4572d4d8f737">
+      <Execution id="b2709464-97fd-4db3-9aad-e6d71d5822f5" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="AtBulkDiscount" />
+    </UnitTest>
+    <UnitTest name="AboveBulkDiscount" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="275048d5-5467-1f31-00db-6c3b40b4dd37">
+      <Execution id="cc93badf-0a0b-42e7-abd0-20f6545724f7" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="AboveBulkDiscount" />
+    </UnitTest>
+    <UnitTest name="ExpressBelowThreshold" storage="/workspace/scratch/5ef8437060ed/qa-sandbox/kt2/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="d132db40-c1b2-9cd9-5a34-27d9cbc3a1a4">
+      <Execution id="754cc50d-4aae-46ec-bc34-d89430eef536" />
+      <TestMethod codeBase="/workspace/scratch/5ef8437060ed/qa-sandbox/KT2/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressBelowThreshold" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="e5333f93-bb4c-f2cf-1d6f-6aacf5923450" executionId="d9504e0a-bed4-4f6e-90ff-20dcc2b714d4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" executionId="125dcafb-aa12-4f27-8ac6-bf2aad7753e8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5b173d5b-f3f6-645c-b798-c92272057b51" executionId="08c79ad3-eacb-4098-80a8-e182aa507a89" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1e1893e-dfc3-3e65-6224-69fa3d9ca621" executionId="d0fb0e7d-78f5-4926-892c-d2d94cb2b2c5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="86fe7397-881e-166f-aa28-74a8f7e23969" executionId="dff5117d-d3af-4b2e-8d00-b49aca696b40" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5bab65cc-b638-b403-16e0-4572d4d8f737" executionId="b2709464-97fd-4db3-9aad-e6d71d5822f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3f1f7d69-8adf-d28c-7fa9-ee219473b0d1" executionId="16b91b33-1e57-4ffb-8fd9-1d02513c1879" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fcd46cbb-7e4b-2317-b376-1be82072dbf9" executionId="6fdd5477-1168-481d-b4a0-a45c3007feef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49611510-21a5-c31a-0884-3dff5d9bff81" executionId="0d38906d-9764-4c43-a32c-9bbb80a6a3a0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3d86e778-d09a-5e6e-cbe2-3dac70a7f6b3" executionId="84e83444-a465-4e5d-ba71-8df38fb09ab0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f42fadd4-8377-9613-62e7-8f1984cae381" executionId="b127063c-11ca-4252-b899-74edb4c17de6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="275048d5-5467-1f31-00db-6c3b40b4dd37" executionId="cc93badf-0a0b-42e7-abd0-20f6545724f7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3ec7b33b-bc83-d47f-6e24-2a19e0164a23" executionId="3de92f69-071c-4f96-b939-bda461ab2163" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d132db40-c1b2-9cd9-5a34-27d9cbc3a1a4" executionId="754cc50d-4aae-46ec-bc34-d89430eef536" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="16408774-0561-9010-65ea-9e2ccbb2ad30" executionId="866cabd2-31b0-4ce6-b547-fa7039521951" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="15" executed="15" passed="12" failed="3" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>

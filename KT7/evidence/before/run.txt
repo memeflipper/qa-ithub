@@ -1,0 +1,7 @@
+  IncidentDesk -> /workspace/scratch/5ef8437060ed/qa-sandbox/KT7/src/IncidentDesk/bin/Debug/net10.0/IncidentDesk.dll
+  IncidentDesk.Tests -> /workspace/scratch/5ef8437060ed/qa-sandbox/KT7/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll
+Test run for /workspace/scratch/5ef8437060ed/qa-sandbox/KT7/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 36 ms - IncidentDesk.Tests.dll (net10.0)
+The test session artifacts were not saved: The user-private temporary directory '/run/user/1000' does not exist.

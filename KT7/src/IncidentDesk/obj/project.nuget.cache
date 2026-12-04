@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "29jR0pOTWf4=",
+  "success": true,
+  "projectFilePath": "/Users/x/Downloads/QA/KT7/src/IncidentDesk/IncidentDesk.csproj",
+  "expectedPackageFiles": [
+    "/Users/x/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/x/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

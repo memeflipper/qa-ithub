@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.1, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/5ef8437060ed/lxp-set
+plugins: allure-pytest-2.16.2, anyio-4.14.2
+collecting ... collected 8 items
+
+KT3/test_petstore.py::TestUsers::test_create_user PASSED                 [ 12%]
+KT3/test_petstore.py::TestUsers::test_read_user PASSED                   [ 25%]
+KT3/test_petstore.py::TestUsers::test_update_name PASSED                 [ 37%]
+KT3/test_petstore.py::TestUsers::test_delete_user PASSED                 [ 50%]
+KT3/test_petstore.py::TestStore::test_inventory PASSED                   [ 62%]
+KT3/test_petstore.py::TestStore::test_place_order PASSED                 [ 75%]
+KT3/test_petstore.py::TestStore::test_read_order PASSED                  [ 87%]
+KT3/test_petstore.py::TestStore::test_delete_order PASSED                [100%]
+
+============================== 8 passed in 28.65s ==============================
